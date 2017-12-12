@@ -5,6 +5,8 @@ http://www.thomas-bayer.com/sqlrest
 http://sqlrest.sourceforge.net/  
 
 ### References:
+https://en.wikipedia.org/wiki/Representational_state_transfer  
+
 
 
 
