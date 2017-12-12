@@ -1,2 +1,10 @@
-#### References:
+## REST = <ins>RE</ins>presentational <ins>S</ins>tate <ins>T</ins>ransfer
+
+### Examples:
+http://www.thomas-bayer.com/sqlrest  
+http://sqlrest.sourceforge.net/  
+
+### References:
+
+
 
